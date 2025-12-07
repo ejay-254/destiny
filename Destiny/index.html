@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Destiny 💖</title>
+
+  <!-- This links to your CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <div class="glow"></div>
+    <div class="tag">For Destiny 💌</div>
+    <div class="heart">💖</div>
+
+    <!-- Put their name here -->
+    <h1>Hey, Destiny</h1>
+    <h2>I made this just for you.</h2>
+
+    <p>
+      I didn’t really know how to say this in person back in highschool,
+      so I did the nerdiest thing possible and coded it instead.
+    </p>
+
+    <button class="btn" onclick="revealMessage()">
+      Tap to reveal my secret
+    </button>
+
+    <div id="secret" class="hidden-message">
+      <p>
+        I really like you Destiny like full blown fr.<b>Thank you for everything literally I dont know what I would do without you.</b> you.  
+        I think you’re funny, smart, and lowkey my favorite person to talk to.
+      </p>
+      <p>
+        This is what I would have told you if I wasnt scared back in highschool.. 💗
+      </p>
+      <div class="signature">
+        From, Ella🫶
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function revealMessage() {
+      const secret = document.getElementById("secret");
+      secret.classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
